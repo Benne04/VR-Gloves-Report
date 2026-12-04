@@ -24,6 +24,9 @@ There are a lot of different haptics that you can have on gloves so it's best to
 
 I chose to use software and parts that was recommended by Lucas VRTech which is a youtuber and software engineer that had the most detailed and perhaps the only self made full scale gloves that have some sort of resistive feedback. This is how I knew that it was doable. But it was quite the challenge mostly due to on how to do the wiring. It was a complete different set of skills that I have no experience in, so I got to research on how to use crimping tools, how to use breadboards and a substantial amount of electrical skills and wiring methods more. The most difficult was to choose which option was the best one. The fear of missing the best option on this part was quite severe. Soldering seemed to be a avid part of a lot of these methods but since I have no experience in soldering and it's difficult level plus the risk of damaging my limited amount of potentiometers and motors, they could be purchased again but the valuable time i have left is not worth the risk, crimping was the safest choice. 
 <br>
+<p align="Center">
+  <img src="glove pic 14.png" width="600"  alt="VR Haptic Gloves">  
+</p>
 
 I learned that you cannot think about what action is the best one for to long, the Fear of missing out wasted quite a bit of my time during this project and would be something I would change for other project in the future gaming related or not.
 <br>
@@ -32,9 +35,7 @@ I learned that you cannot think about what action is the best one for to long, t
 
 The first 3 weeks was research, I already knew directly what I wanted to do but the biggest problem I thought of would be that it wasn't close enough to the software side to be an accepted but was thankfully so. Originally the plan was to create a prototype game that fully utilizes the gloves and would show the difference in feeling and immersion, this however would be scrapped 4 weeks in when realising the scope of the project at hand. The only gloves that was purchasable was on a corporate level and was most of the time only obtainable through a business but was still valuable due to the knowledge and expertise of those who made them. As said previously there are multiple features a glove can have that increases immersion, of all of these the most realistic to do was resistive feedback and finger tracking since I found a person who made a pair of gloves with these features being the main part of them. The Guy that made those gloves is Lucas VRTech as said before he is a youtuber who made haptic gloves for VR. The gloves that were made by Lucas had a whole GitHub page going into major detail on how most of the gloves works and gives a great amount of tips on how to make these gloves yourself. The biggest problem with this however was that the instructions was written in a way that expected the reader to be well versed in electronic practises such as soldering, crimping and just general electrical knowledge. This was outside of my expertise.
 <br>
-<p align="Center">
-  <img src="glove pic14.jpg" width="400"  alt="VR Haptic Gloves">  
-</p>
+
 despite the lack of knowledge I chose that Lucas github and instructual videos was the best source to look for information and would create the gloves following his example with the wiring needed to be learned elsewhere.
 The best source of information was a video that was made by Lucas on how to build the gloves. The video was a quick overview and skips some major parts on how to build the gloves mostly in the wiring section. The video and most of Lucas instructions seems to be made for people who are already used to these sort of diy projects and have quite a wide set of skills in the technical department.
 <br>
