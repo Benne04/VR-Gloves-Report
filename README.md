@@ -39,7 +39,9 @@ The best source of information was a video that was made by Lucas on how to buil
 
 I got quite a lot of help from an electrical teacher from the school to know the basics and what to do and what not to do. It helped severly to have someone that is well versed in the subject at hand and someone to really make the project feel believable. He was the one that recommended me WAGO so that i could get functional gloves in the end despite plan A and B failing and also I would've never known that soldering didn't work without loaning a soldering station.
 <br>
-
+<p align="center">
+  <img src="glove pic1.jpg" width="40"  style="transform: rotate(90deg);" alt="VR Haptic Gloves">
+</p>
 This project was a scrapped project that I was unable to complete due to complexity and other reasons. So the 3d-printed parts where done already during the first attempt which was basically how long I made it. Most of the part list came from recommendations by Lucas on his GitHub page and could be ordered on amazon including dupont cables which are cables with plastic ends to easily connect directly on the esp32 dev board that is the center of the whole gloves, potentiometers that measures the amount the potentiometer is turned made by me moving my fingers and sending a value based on that to the motors that will activate to lock my fingers in place to resemble something being in the way of where the finger were supposed to go, aka to simulate the resistance of touching something. One interesting part was the utilization of cheap badge reels that you can order on Amazon, you essentially break it apart and use the same mechanism that pull your badge back to it's place on the back of your fingers so that the string always is tensioned by using a spring that is connected to the potentiometer and a string that is connected to the top of your finger. 
 <br>
 
